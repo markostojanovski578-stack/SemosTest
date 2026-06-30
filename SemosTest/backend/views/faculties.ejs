@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculties</title>
+</head>
+<body>
+
+<h1>Faculties</h1>
+
+<form method="POST" action="/faculties">
+    <input type="text" name="name" placeholder="Faculty name">
+
+
+
+
+    <select name="university">
+        <% universities.forEach(university=>{ %>
+            <option value="<%= university._id %>">
+                <%= university.name %>
+
+            </option>
+        <% }) %>
+
+
+    </select>
+
+        <button type="submit">Add Faculty</button>
+</form>
+
+<br>
+
+
+
+<table border="1">
+<tr>
+    <th>Faculty</th>
+    <th>University</th>
+      <th>Actions</th>
+</tr>
+
+<% faculties.forEach(faculty=>{ %>
+<tr>
+    <td><%= faculty.name %></td>
+    <td><%= faculty.university.name %></td>
+    <td>
+             <form method="POST" action="/faculties/<%= faculty._id %>?_method=DELETE">
+            <button>Delete</button>
+        </form>
+    </td>
+</tr>
+
+<% }) %>
+
+</table>
+
+<br>
+
+    <a href="/universities">Universities</a>
+
+</body>
+</html>

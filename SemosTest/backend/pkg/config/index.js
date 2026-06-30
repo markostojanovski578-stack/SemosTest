@@ -1,0 +1,28 @@
+const fs = require("fs");
+let config = null;
+
+
+if(!config){
+    const data = fs.readFileSync(
+        `${__dirname}/../../config.json`
+    );
+
+    config = JSON.parse(data);
+}
+
+
+const getSection = (section)=>{
+    if(config[section]){
+        return config[section];
+    }
+
+    return null;
+
+
+    
+};
+
+
+module.exports = {
+    getSection
+};

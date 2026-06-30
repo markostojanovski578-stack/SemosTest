@@ -1,0 +1,10 @@
+{
+  "db": {
+    "username": "markostojanovski001",
+    "password": "marko123123123",
+    "dbname": "universities"
+  },
+  "services": {
+    "port": 3000
+  }
+}

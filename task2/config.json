@@ -1,0 +1,15 @@
+{
+    "db":{
+        "username":"markostojanovski001",
+        "password":"marko123123123",
+        "dbname":"AcademyDB"
+    },
+
+    "security":{
+        "jwt_secret":"secret"
+    },
+
+    "server":{
+        "port":3000
+    }
+}
